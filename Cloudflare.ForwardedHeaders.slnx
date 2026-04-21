@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Cloudflare.ForwardedHeaders/Cloudflare.ForwardedHeaders.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Cloudflare.ForwardedHeaders.Tests/Cloudflare.ForwardedHeaders.Tests.csproj" />
+  </Folder>
+</Solution>

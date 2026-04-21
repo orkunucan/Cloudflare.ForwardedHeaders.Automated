@@ -1,0 +1,14 @@
+<Project>
+  <PropertyGroup>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Authors>Cloudflare.ForwardedHeaders</Authors>
+    <PackageProjectUrl>https://github.com/orkunucan/Cloudflare.ForwardedHeaders.Automated</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/orkunucan/Cloudflare.ForwardedHeaders.Automated</RepositoryUrl>
+    <RepositoryType>git</RepositoryType>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageRequireLicenseAcceptance>false</PackageRequireLicenseAcceptance>
+  </PropertyGroup>
+</Project>
